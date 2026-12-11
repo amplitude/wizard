@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.19.1](https://github.com/amplitude/wizard/compare/wizard-v1.19.0...wizard-v1.19.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** upgrade vulnerable wizard dependencies (NTH-2494) ([#882](https://github.com/amplitude/wizard/issues/882)) ([d7cdf25](https://github.com/amplitude/wizard/commit/d7cdf25b73c001c5ffad44da0d2018ec1f441542))
+
 ## [1.19.0](https://github.com/amplitude/wizard/compare/wizard-v1.18.2...wizard-v1.19.0) (2026-11-06)
 
 
